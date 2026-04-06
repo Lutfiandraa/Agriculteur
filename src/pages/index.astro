@@ -1,0 +1,39 @@
+---
+import MainLayout from "../layouts/MainLayout.astro";
+import Home from "../../frontend/pages/Home";
+import Catalog from "../../frontend/pages/Catalog";
+import Information from "../../frontend/pages/Information";
+import Contact from "../../frontend/pages/Contact";
+---
+
+<MainLayout title="NgodingYukk Clone Style | Astro + React">
+  <header class="sticky top-0 z-10 border-b border-white/25 bg-gradient-to-r from-slate-300/20 via-zinc-200/15 to-slate-300/20 backdrop-blur-xl">
+    <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
+      <a href="#" class="text-lg font-extrabold text-emerald-300">Agriculteur</a>
+      <div class="hidden gap-6 text-sm font-medium text-slate-100 md:flex">
+        <a href="#home" class="transition hover:text-emerald-300">Home</a>
+        <a href="#catalog" class="hover:text-emerald-300">Catalog</a>
+        <a href="#information" class="hover:text-emerald-300">Information</a>
+        <a href="#contact" class="hover:text-emerald-300">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="space-y-10 py-6 md:space-y-16 md:py-10">
+    <Home client:load />
+    <Catalog client:load />
+    <Information client:load />
+    <Contact client:load />
+  </main>
+
+  <footer class="border-t border-white/20 px-6 py-8 text-center text-sm text-slate-300/80">
+    <a
+      href="https://portofolio-andra.vercel.app/"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="transition hover:text-slate-200"
+    >
+      Andra Developer © 2026
+    </a>
+  </footer>
+</MainLayout>
