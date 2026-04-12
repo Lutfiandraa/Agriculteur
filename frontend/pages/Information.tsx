@@ -10,13 +10,13 @@ export default function Information() {
   return (
     <motion.section
       id="information"
-      className="mx-auto w-full max-w-7xl px-6 py-20"
+      className="mx-auto w-full max-w-7xl px-6 py-12 md:py-24"
       initial={{ opacity: 0, y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
-      <div className="grid gap-8 md:grid-cols-2">
+      <div className="grid gap-6 md:grid-cols-2 md:gap-8">
         <div className="rounded-2xl border border-emerald-700/45 bg-emerald-950/55 p-6 shadow-sm shadow-emerald-950/40">
           <h3 className="text-2xl font-bold text-emerald-50">FAQ</h3>
           <div className="mt-4 space-y-4">

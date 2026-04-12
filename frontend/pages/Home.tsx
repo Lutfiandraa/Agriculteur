@@ -49,14 +49,14 @@ export default function Home() {
   return (
     <motion.section
       id="home"
-      className="mx-auto grid w-full max-w-7xl gap-12 px-6 py-20 md:grid-cols-2 md:items-center md:py-24"
+      className="mx-auto grid w-full max-w-7xl gap-12 px-6 py-12 md:grid-cols-2 md:items-center md:py-24"
       initial={{ opacity: 0, y: 24 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.25 }}
       transition={{ duration: 0.65, ease: "easeOut" }}
     >
       <div>
-        <h1 className="mt-4 text-4xl font-extrabold leading-tight text-emerald-50 md:text-5xl">
+        <h1 className="mt-4 text-3xl font-extrabold leading-tight text-emerald-50 sm:text-4xl md:text-5xl">
           Menghubungkan Anda dengan Ternak Berkualitas
         </h1>
         <p className="mt-4 max-w-xl text-base text-slate-300/90">
@@ -78,7 +78,7 @@ export default function Home() {
         </div>
       </div>
       <div className="rounded-2xl border border-emerald-800/45 bg-emerald-950/40 p-6 shadow-sm shadow-black/40">
-        <div className="grid grid-cols-3 gap-3">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
           <StatCard label="Rating" endValue={4.8} decimals={1} />
           <StatCard label="Client" endValue={26} suffix="+" />
           <StatCard label="Project" endValue={7} suffix="+" />

@@ -6,14 +6,14 @@ export default function Contact() {
   return (
     <motion.section
       id="contact"
-      className="mx-auto w-full max-w-7xl px-6 pb-24 pt-16"
+      className="mx-auto w-full max-w-7xl px-6 py-12 md:py-24"
       initial={{ opacity: 0, y: 28 }}
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, amount: 0.2 }}
       transition={{ duration: 0.6, ease: "easeOut" }}
     >
-      <div className="rounded-3xl border border-emerald-600/40 bg-gradient-to-r from-emerald-900 via-emerald-800 to-emerald-700 p-8 text-white shadow-lg shadow-emerald-950/50 md:p-12">
-        <h3 className="text-3xl font-bold">Siap Diskusi Proyek?</h3>
+      <div className="rounded-3xl border border-emerald-600/40 bg-gradient-to-r from-emerald-900 via-emerald-800 to-emerald-700 p-6 text-white shadow-lg shadow-emerald-950/50 md:p-12">
+        <h3 className="text-2xl font-bold md:text-3xl">Siap Diskusi Proyek?</h3>
         <p className="mt-2 max-w-2xl text-sm text-emerald-50/90">
           Klik tombol di bawah untuk konsultasi cepat via WhatsApp. Kami bantu dari konsep sampai deploy.
         </p>

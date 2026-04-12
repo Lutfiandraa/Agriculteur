@@ -1,5 +1,6 @@
 ---
 import MainLayout from "../layouts/MainLayout.astro";
+import Navbar from "../../frontend/components/Navbar";
 import Home from "../../frontend/pages/Home";
 import Catalog from "../../frontend/pages/Catalog";
 import Information from "../../frontend/pages/Information";
@@ -7,19 +8,9 @@ import Contact from "../../frontend/pages/Contact";
 ---
 
 <MainLayout title="Peternakans | Astro + React">
-  <header class="sticky top-0 z-10 border-b border-white/25 bg-linear-to-r from-slate-300/20 via-zinc-200/15 to-slate-300/20 backdrop-blur-xl">
-    <nav class="mx-auto flex w-full max-w-6xl items-center justify-between px-6 py-4">
-      <a href="#" class="text-lg font-extrabold text-emerald-300">Agriculteur</a>
-      <div class="hidden gap-6 text-sm font-medium text-slate-100 md:flex">
-        <a href="#home" class="transition hover:text-emerald-300">Home</a>
-        <a href="#catalog" class="hover:text-emerald-300">Catalog</a>
-        <a href="#information" class="hover:text-emerald-300">Information</a>
-        <a href="#contact" class="hover:text-emerald-300">Contact</a>
-      </div>
-    </nav>
-  </header>
+  <Navbar client:load />
 
-  <main class="space-y-10 py-6 md:space-y-16 md:py-10">
+  <main class="space-y-10 py-16 md:space-y-16 md:py-24">
     <Home client:load />
     <Catalog client:load />
     <Information client:load />
